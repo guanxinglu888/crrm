@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.production
+.env.testing
+*.log
+
+# Uploads and Backups (用户上传的文件和备份)
+uploads/
+backups/
+test_uploads/
+
+# Secrets and Credentials (密钥和凭证)
+secrets/
+credentials/
+*.pem
+*.key
+*.crt
+
+# Database
+*.db
+*.sqlite3
+
+# Logs (日志文件)
+logs/
+
+# Coverage reports (测试覆盖率报告)
+htmlcov/
+.coverage
+.pytest_cache/
