@@ -1,0 +1,11 @@
+D:\ys\crrm
+C:\Users\Admin\AppData\Local\Android\Sdk\emulator\emulator.exe
+8
+C:\Users\Admin\AppData\Local\Android\Sdk\emulator\emulator.exe
+-avd
+Pixel_4_CRM
+-gpu
+swiftshader_indirect
+-no-audio
+-no-snapshot-load
+-no-accel

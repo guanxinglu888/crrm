@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+.env.local
+.env.production
+.env.testing
+*.log
+secrets/
+credentials/
+*.pem
+*.key
+*.crt
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+logs/
+
+# Uploads and Backups
+uploads/
+backups/
+test_uploads/
+
+# Coverage reports
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Test screenshots and reports
+test-screenshots/
+test_screenshots/
+test_screenshots_fixed/
+test-results/
+test-reports/
+test_final_100/
+# Screenshots - 忽略大部分测试截图，但保留关键文档截图
+test_*.png
+test_after_login.png
+test_customer_list.png
+test_dynamic_fields.png
+test_field_config.png
+test_login.png
+test_page.png
+test_1_login.png
+
+# Temporary test scripts (保留 final_api_test.py 作为正式测试脚本)
+test_*.py
+retest_*.py
+check_*.py
+debug_*.py
+diagnose_*.py
+inspect_*.py
+verify_*.py
+fix_*.py
+eval_*.py
+find_*.py
+!final_api_test.py
+
+# Frontend test scripts
+test-frontend.py
+test-frontend-v2.py
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db

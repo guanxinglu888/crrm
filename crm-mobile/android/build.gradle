@@ -1,0 +1,39 @@
+buildscript {
+    ext {
+        buildToolsVersion = "34.0.0"
+        minSdkVersion = 21
+        compileSdkVersion = 34
+        targetSdkVersion = 34
+        ndkVersion = "25.2.9519653"
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle:8.2.0")
+    }
+}
+
+allprojects {
+    repositories {
+        maven {
+            url("$rootDir/../node_modules/react-native/android")
+        }
+        maven {
+            url("$rootDir/../node_modules/react-native-camera/android")
+        }
+        maven {
+            url("$rootDir/../node_modules/react-native-push-notification/android")
+        }
+        maven {
+            url("$rootDir/../node_modules/react-native-maps/android")
+        }
+        maven {
+            url("$rootDir/../node_modules/@react-native-async-storage/async-storage/android")
+        }
+        google()
+        mavenCentral()
+        maven { url 'https://www.jitpack.io' }
+    }
+}

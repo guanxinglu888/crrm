@@ -1,0 +1,462 @@
+{
+  "summary": {
+    "total": 33,
+    "normal": 25,
+    "error": 8,
+    "test_time": "2026-05-11 23:42:00"
+  },
+  "results": [
+    {
+      "group": "客户管理",
+      "page": "我的客户",
+      "path": "/customer",
+      "status": "控制台1个错误",
+      "errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+          "location": {
+            "url": "http://localhost:8081/api/dashboard/quick-stats",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:40:00"
+        }
+      ],
+      "screenshot": "d:/ys/crrm/test_screenshots/03_我的客户.png"
+    },
+    {
+      "group": "客户管理",
+      "page": "公海客户",
+      "path": "/sea",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/04_公海客户.png"
+    },
+    {
+      "group": "客户管理",
+      "page": "客户地图",
+      "path": "/map",
+      "status": "异常: Timeout 10000ms exceeded.",
+      "errors": [],
+      "screenshot": null
+    },
+    {
+      "group": "客户管理",
+      "page": "客户生命周期",
+      "path": "/customer-lifecycle",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/06_客户生命周期.png"
+    },
+    {
+      "group": "客户管理",
+      "page": "客户统计",
+      "path": "/customer-report",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/07_客户统计.png"
+    },
+    {
+      "group": "销售管理",
+      "page": "线索管理",
+      "path": "/lead",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/08_线索管理.png"
+    },
+    {
+      "group": "销售管理",
+      "page": "商机管理",
+      "path": "/opportunity",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/09_商机管理.png"
+    },
+    {
+      "group": "销售管理",
+      "page": "商机看板",
+      "path": "/opportunity-kanban",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/10_商机看板.png"
+    },
+    {
+      "group": "合同管理",
+      "page": "合同管理",
+      "path": "/contract",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/11_合同管理.png"
+    },
+    {
+      "group": "合同管理",
+      "page": "交付管理",
+      "path": "/delivery",
+      "status": "控制台1个错误",
+      "errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+          "location": {
+            "url": "http://localhost:8081/api/user/list?page=1&size=500&role=manager",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:40:44"
+        }
+      ],
+      "screenshot": "d:/ys/crrm/test_screenshots/12_交付管理.png"
+    },
+    {
+      "group": "售后管理",
+      "page": "客户回访",
+      "path": "/follow-up",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/13_客户回访.png"
+    },
+    {
+      "group": "售后管理",
+      "page": "续费管理",
+      "path": "/renewal",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/14_续费管理.png"
+    },
+    {
+      "group": "售后管理",
+      "page": "工单管理",
+      "path": "/ticket",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/15_工单管理.png"
+    },
+    {
+      "group": "售后管理",
+      "page": "续费预警",
+      "path": "/renewal-alert",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/16_续费预警.png"
+    },
+    {
+      "group": "日程中心",
+      "page": "日程中心",
+      "path": "/schedule",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/17_日程中心.png"
+    },
+    {
+      "group": "日程中心",
+      "page": "任务管理",
+      "path": "/task",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/18_任务管理.png"
+    },
+    {
+      "group": "日程中心",
+      "page": "日程提醒",
+      "path": "/reminder",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/19_日程提醒.png"
+    },
+    {
+      "group": "产品管理",
+      "page": "产品信息",
+      "path": "/product",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/20_产品信息.png"
+    },
+    {
+      "group": "产品管理",
+      "page": "分类管理",
+      "path": "/product-category",
+      "status": "控制台2个错误",
+      "errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+          "location": {
+            "url": "http://localhost:8081/api/product-category/list",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:41:15"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+          "location": {
+            "url": "http://localhost:8081/api/product-category/list",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:41:17"
+        }
+      ],
+      "screenshot": "d:/ys/crrm/test_screenshots/21_分类管理.png"
+    },
+    {
+      "group": "产品管理",
+      "page": "库存管理",
+      "path": "/inventory",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/22_库存管理.png"
+    },
+    {
+      "group": "知识库",
+      "page": "知识库",
+      "path": "/knowledge",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/23_知识库.png"
+    },
+    {
+      "group": "审批管理",
+      "page": "审批列表",
+      "path": "/approval",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/24_审批列表.png"
+    },
+    {
+      "group": "统计报表",
+      "page": "业绩统计",
+      "path": "/performance",
+      "status": "空白页面",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/25_业绩统计.png"
+    },
+    {
+      "group": "统计报表",
+      "page": "业绩排行",
+      "path": "/sales-ranking",
+      "status": "控制台2个错误",
+      "errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+          "location": {
+            "url": "http://localhost:8081/api/performance/ranking?dimension=amount&time_range=month",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:41:30"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+          "location": {
+            "url": "http://localhost:8081/api/performance/ranking?dimension=amount&time_range=month",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:41:32"
+        }
+      ],
+      "screenshot": "d:/ys/crrm/test_screenshots/26_业绩排行.png"
+    },
+    {
+      "group": "统计报表",
+      "page": "提成规则",
+      "path": "/commission-rule",
+      "status": "控制台2个错误",
+      "errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+          "location": {
+            "url": "http://localhost:8081/api/commission-rule/list",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:41:33"
+        },
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+          "location": {
+            "url": "http://localhost:8081/api/commission-rule/list",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:41:36"
+        }
+      ],
+      "screenshot": "d:/ys/crrm/test_screenshots/27_提成规则.png"
+    },
+    {
+      "group": "统计报表",
+      "page": "成本利润",
+      "path": "/cost-profit",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/28_成本利润.png"
+    },
+    {
+      "group": "统计报表",
+      "page": "报表分析",
+      "path": "/analytics",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/29_报表分析.png"
+    },
+    {
+      "group": "系统",
+      "page": "用户管理",
+      "path": "/user-management",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/30_用户管理.png"
+    },
+    {
+      "group": "系统",
+      "page": "角色管理",
+      "path": "/system/roles",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/31_角色管理.png"
+    },
+    {
+      "group": "系统",
+      "page": "权限管理",
+      "path": "/system/permissions",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/32_权限管理.png"
+    },
+    {
+      "group": "系统",
+      "page": "系统配置",
+      "path": "/system-config",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/33_系统配置.png"
+    },
+    {
+      "group": "系统",
+      "page": "编码规则",
+      "path": "/code-rule",
+      "status": "正常",
+      "errors": [],
+      "screenshot": "d:/ys/crrm/test_screenshots/34_编码规则.png"
+    },
+    {
+      "group": "系统",
+      "page": "系统日志",
+      "path": "/system-log",
+      "status": "页面错误",
+      "errors": [
+        {
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "location": {
+            "url": "http://localhost:8081/api/operation-log/trend?days=7",
+            "lineNumber": 0,
+            "columnNumber": 0
+          },
+          "time": "23:41:57"
+        }
+      ],
+      "screenshot": "d:/ys/crrm/test_screenshots/35_系统日志.png"
+    }
+  ],
+  "all_console_errors": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "location": {
+        "url": "http://localhost:8081/api/dashboard/quick-stats",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:40:00"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+      "location": {
+        "url": "http://localhost:8081/api/user/list?page=1&size=500&role=manager",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:40:44"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "location": {
+        "url": "http://localhost:8081/api/product-category/list",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:41:15"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "location": {
+        "url": "http://localhost:8081/api/product-category/list",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:41:17"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "location": {
+        "url": "http://localhost:8081/api/performance/ranking?dimension=amount&time_range=month",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:41:30"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "location": {
+        "url": "http://localhost:8081/api/performance/ranking?dimension=amount&time_range=month",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:41:32"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "location": {
+        "url": "http://localhost:8081/api/commission-rule/list",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:41:33"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "location": {
+        "url": "http://localhost:8081/api/commission-rule/list",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:41:36"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "location": {
+        "url": "http://localhost:8081/api/operation-log/trend?days=7",
+        "lineNumber": 0,
+        "columnNumber": 0
+      },
+      "time": "23:41:57"
+    }
+  ]
+}

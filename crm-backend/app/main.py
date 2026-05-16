@@ -25,6 +25,8 @@ from app.api.v1 import sales_target, inventory, customer_recommend, approval_wor
 from app.api.v1 import commission_rule, product_category, report_config, permission, ticket, lifecycle, renewal_alert
 from app.api.v1 import customer_field_config
 from app.api.v1 import data_cleanup
+from app.api.v1 import workflow_suggest
+from app.api.v1 import workflow_rule_config
 
 # ===== 增强版API路由导入 =====
 from app.api.v1 import report
@@ -212,6 +214,8 @@ app.include_router(lifecycle.router)
 app.include_router(renewal_alert.router)
 app.include_router(customer_field_config.router)
 app.include_router(data_cleanup.router)
+app.include_router(workflow_suggest.router)
+app.include_router(workflow_rule_config.router)
 
 # ===== 其他API路由注册 =====
 app.include_router(report.router)
